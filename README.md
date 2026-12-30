@@ -2,6 +2,11 @@
 
 Command-line tool for normalising downloaded transactions from CSV and QIF into OFX.
 
+## Policies
+
+- No AI/LLM use of any kind.
+- No bigotry of any kind.
+
 ## Synopsis
 
 ```
